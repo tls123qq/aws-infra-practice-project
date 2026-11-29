@@ -19,7 +19,7 @@ resource "aws_iam_role" "github_ci" {
             "token.actions.githubusercontent.com:aud" = "sts.amazonaws.com"
           },
           StringLike = {
-            "token.actions.githubusercontent.com:sub" = "repo:tls123qq/aws-infra-practice-project:*"
+            "token.actions.githubusercontent.com:sub" = "repo:tls123qq@184481720/aws-infra-practice-project@1354436779:*"
           }
         }
       },
