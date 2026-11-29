@@ -25,6 +25,6 @@ resource "aws_iam_instance_profile" "pull_ecr_inst_prof" {
 }
 
 resource "aws_iam_role_policy_attachment" "ssm_ec2" {
-  role = aws_iam_role.pull_ecr.id
+  role       = aws_iam_role.pull_ecr.id
   policy_arn = "arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore"
 }
